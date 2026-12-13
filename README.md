@@ -16,6 +16,8 @@
   <img alt="Docker" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" />
   <img alt="GitHub" width="50px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
   <img alt="Terminal" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+  <img alt="Claude" width="50px" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg" />
+  <img alt="OpenAI Codex" width="50px" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openai.svg" />
 </p>
 
 
@@ -33,6 +35,8 @@
   [<img alt="Solutions Architect" width="120px" src="https://images.credly.com/size/340x340/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" />](https://www.credly.com/badges/2bbfb5b8-9296-44ba-9bcb-ac76a457d660)
   [<img alt="Security-Specialty" width="120px" src="https://images.credly.com/size/340x340/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" />](https://www.credly.com/badges/564be69c-ec61-414a-98c6-d4b5e531abec)
   [<img alt="Cloud Architect" width="110px" src="https://templates.images.credential.net/16590181582433100721069374350922.png" />](https://www.credential.net/7b77f4b1-433e-4307-b92c-cbb8276a78a8)
+  [<img alt="Claude Certified Architect - Professional" width="120px" src="https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/linkedin_thumb_blob" />](https://www.credly.com/badges/1b0ef01a-a7af-4f30-a281-2b2c1e4b5c45)
+  [<img alt="AWS Certified AI Business Strategist Early Adopter" width="120px" src="https://images.credly.com/images/b7716dcd-7fd1-4cb2-bcc8-23685f1bcdd8/linkedin_thumb_blob" />](https://www.credly.com/badges/7e76db5d-57f0-4213-ae47-d8529003e200)
 </p>
 
 <!--
